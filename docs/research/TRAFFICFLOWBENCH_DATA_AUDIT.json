@@ -1,0 +1,4442 @@
+{
+  "release_root": "D:\\TrafficFlowBench\\release\\kaggle_public",
+  "total_files": 9688,
+  "total_bytes": 12387782323,
+  "file_types": {
+    ".json": 13,
+    ".csv": 240,
+    ".parquet": 9434,
+    ".md": 1
+  },
+  "groups": {
+    "network/path_link_incidence.csv": {
+      "files": 10,
+      "bytes": 75473971,
+      "rows": 3915981,
+      "nulls": {
+        "link_id": 0,
+        "path_id": 0
+      },
+      "nonfinite": {},
+      "range_violations": {},
+      "ranges": {},
+      "schemas": {
+        "505812d5a68d": 10
+      }
+    },
+    "network/links.csv": {
+      "files": 10,
+      "bytes": 53020,
+      "rows": 1583,
+      "nulls": {
+        "link_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.01,
+          "max": 7.771
+        },
+        "lanes": {
+          "min": 1.0,
+          "max": 8.0
+        },
+        "free_speed_kmh": {
+          "min": 104.9,
+          "max": 128.1
+        },
+        "capacity_vph": {
+          "min": 4464.0,
+          "max": 21326.4
+        }
+      },
+      "schemas": {
+        "f294ae1c9cad": 5,
+        "45b300269ba2": 5
+      }
+    },
+    "network/fd_parameters.csv": {
+      "files": 10,
+      "bytes": 90997,
+      "rows": 1583,
+      "nulls": {
+        "link_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.01,
+          "max": 7.771
+        },
+        "lanes": {
+          "min": 1.0,
+          "max": 8.0
+        },
+        "free_speed_kmh": {
+          "min": 104.9,
+          "max": 128.1
+        },
+        "capacity_vph": {
+          "min": 4464.0,
+          "max": 21326.4
+        },
+        "critical_density": {
+          "min": 37.79847586790856,
+          "max": 184.3249783923941
+        },
+        "k_jam": {
+          "min": 100.37314734088928,
+          "max": 800.0
+        }
+      },
+      "schemas": {
+        "8b5dee521c1a": 5,
+        "19f80b421708": 5
+      }
+    },
+    "network/lwr_mainline_topology.csv": {
+      "files": 10,
+      "bytes": 231048,
+      "rows": 1583,
+      "nulls": {
+        "mainline_link_id": 0,
+        "incoming_link_ids": 0,
+        "outgoing_link_ids": 0,
+        "on_ramp_link_ids": 1076,
+        "off_ramp_link_ids": 1180,
+        "incoming_has_sensor": 0,
+        "outgoing_has_sensor": 0,
+        "lanes": 0,
+        "length_km": 0,
+        "capacity_vph": 0,
+        "free_speed_kmh": 0,
+        "order_index": 0,
+        "link_id": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "detector_id": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0
+      },
+      "nonfinite": {
+        "lanes": 0,
+        "length_km": 0,
+        "capacity_vph": 0,
+        "free_speed_kmh": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0
+      },
+      "range_violations": {
+        "lanes< 1.0": 0,
+        "length_km< 0.0": 0
+      },
+      "ranges": {
+        "lanes": {
+          "min": 1.0,
+          "max": 9.0
+        },
+        "length_km": {
+          "min": 0.001,
+          "max": 7.771
+        },
+        "capacity_vph": {
+          "min": 2000.0,
+          "max": 18000.0
+        },
+        "free_speed_kmh": {
+          "min": 88.0,
+          "max": 105.0
+        },
+        "order_index": {
+          "min": 0.0,
+          "max": 351.0
+        },
+        "from_node": {
+          "min": 1.0,
+          "max": 436.0
+        },
+        "to_node": {
+          "min": 1.0,
+          "max": 435.0
+        },
+        "has_sensor": {
+          "min": 0.0,
+          "max": 1.0
+        },
+        "n_incoming": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "n_outgoing": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "n_incoming_no_sensor": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "n_outgoing_no_sensor": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "free_flow_speed_kmh": {
+          "min": 88.0,
+          "max": 105.0
+        }
+      },
+      "schemas": {
+        "201f6d9e4d86": 10
+      }
+    },
+    "network/ramp_attachment_map.csv": {
+      "files": 10,
+      "bytes": 35426,
+      "rows": 972,
+      "nulls": {
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0
+      },
+      "nonfinite": {},
+      "range_violations": {},
+      "ranges": {},
+      "schemas": {
+        "63968a8fe950": 10
+      }
+    },
+    "network/synthetic_ramp_attachment_map.csv": {
+      "files": 10,
+      "bytes": 35426,
+      "rows": 972,
+      "nulls": {
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0
+      },
+      "nonfinite": {},
+      "range_violations": {},
+      "ranges": {},
+      "schemas": {
+        "63968a8fe950": 10
+      }
+    },
+    "network/path_set.csv": {
+      "files": 10,
+      "bytes": 36658216,
+      "rows": 35354,
+      "nulls": {
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "link_seq": 0
+      },
+      "nonfinite": {},
+      "range_violations": {},
+      "ranges": {},
+      "schemas": {
+        "92abe84d7a2d": 10
+      }
+    },
+    "mainline_masked/private/R1": {
+      "files": 103,
+      "bytes": 135612511,
+      "rows": 4777056,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 1569901,
+        "flow_vph": 1569901,
+        "occupancy": 1569901,
+        "density_occ_linear_vehpkm": 1569901,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0
+      },
+      "nonfinite": {
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "milepost": {
+          "min": 0.0,
+          "max": 80.43299999999995
+        },
+        "speed_kmh": {
+          "min": 6.190195015710331,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 368.8060793475711,
+          "max": 11840.884785828712
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "65d6fcde0b45": 103
+      }
+    },
+    "mainline_masked/private/R2": {
+      "files": 113,
+      "bytes": 133726693,
+      "rows": 5253408,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 2119949,
+        "flow_vph": 2119949,
+        "occupancy": 2119949,
+        "density_occ_linear_vehpkm": 2119949,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0
+      },
+      "nonfinite": {
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "milepost": {
+          "min": 0.0,
+          "max": 80.43299999999995
+        },
+        "speed_kmh": {
+          "min": 5.571770341909628,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 401.5919924906863,
+          "max": 12336.394453417519
+        },
+        "occupancy": {
+          "min": 0.0012144049959803248,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.3461054238543926,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "65d6fcde0b45": 113
+      }
+    },
+    "mainline_masked/private/R3": {
+      "files": 84,
+      "bytes": 71507513,
+      "rows": 3646656,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 2010029,
+        "flow_vph": 2010029,
+        "occupancy": 2010029,
+        "density_occ_linear_vehpkm": 2010029,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0
+      },
+      "nonfinite": {
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "milepost": {
+          "min": 0.0,
+          "max": 80.43299999999995
+        },
+        "speed_kmh": {
+          "min": 8.718771586988009,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 350.35334439986843,
+          "max": 12430.55730804858
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "65d6fcde0b45": 84
+      }
+    },
+    "ramp_states/private": {
+      "files": 300,
+      "bytes": 77373658,
+      "rows": 8398080,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "flow_vph": 1720777,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0
+      },
+      "nonfinite": {
+        "flow_vph": 0
+      },
+      "range_violations": {
+        "flow_vph< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "flow_vph": {
+          "min": 0.0,
+          "max": 1086.880127756175
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "731e609ba2d8": 300
+      }
+    },
+    "mainline_truth/train": {
+      "files": 2730,
+      "bytes": 4351692903,
+      "rows": 124461792,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 20576377,
+        "flow_vph": 20576377,
+        "occupancy": 20576377,
+        "density_occ_linear_vehpkm": 20576377,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0
+      },
+      "nonfinite": {
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "milepost": {
+          "min": 0.0,
+          "max": 80.43299999999995
+        },
+        "speed_kmh": {
+          "min": 4.925968788098993,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 338.6087753967891,
+          "max": 12503.791330324615
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "18663cc86003": 2730
+      }
+    },
+    "mainline_masked/train/R1": {
+      "files": 874,
+      "bytes": 1171906483,
+      "rows": 40694112,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 12935539,
+        "flow_vph": 12935539,
+        "occupancy": 12935539,
+        "density_occ_linear_vehpkm": 12935539,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0
+      },
+      "nonfinite": {
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "milepost": {
+          "min": 0.0,
+          "max": 80.43299999999995
+        },
+        "speed_kmh": {
+          "min": 5.832981207599247,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 341.81170662793426,
+          "max": 12030.761173914327
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "65d6fcde0b45": 874
+      }
+    },
+    "mainline_masked/train/R2": {
+      "files": 938,
+      "bytes": 1074028348,
+      "rows": 41735520,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 16457074,
+        "flow_vph": 16457074,
+        "occupancy": 16457074,
+        "density_occ_linear_vehpkm": 16457074,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0
+      },
+      "nonfinite": {
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "milepost": {
+          "min": 0.0,
+          "max": 80.43299999999995
+        },
+        "speed_kmh": {
+          "min": 4.933144578344838,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 338.6087753967891,
+          "max": 12503.791330324615
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "65d6fcde0b45": 938
+      }
+    },
+    "mainline_masked/train/R3": {
+      "files": 918,
+      "bytes": 833574514,
+      "rows": 42032160,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 22967527,
+        "flow_vph": 22967527,
+        "occupancy": 22967527,
+        "density_occ_linear_vehpkm": 22967527,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0
+      },
+      "nonfinite": {
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "milepost": {
+          "min": 0.0,
+          "max": 80.43299999999995
+        },
+        "speed_kmh": {
+          "min": 5.168319765588235,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 351.3038172364099,
+          "max": 12347.243562063764
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "65d6fcde0b45": 918
+      }
+    },
+    "ramp_states/train": {
+      "files": 2730,
+      "bytes": 703105593,
+      "rows": 76422528,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "flow_vph": 15659060,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0
+      },
+      "nonfinite": {
+        "flow_vph": 0
+      },
+      "range_violations": {
+        "flow_vph< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "flow_vph": {
+          "min": 0.0,
+          "max": 924.1734799814316
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "731e609ba2d8": 2730
+      }
+    },
+    "mainline_masked/validation/R1": {
+      "files": 103,
+      "bytes": 142294147,
+      "rows": 4983552,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 1619865,
+        "flow_vph": 1619865,
+        "occupancy": 1619865,
+        "density_occ_linear_vehpkm": 1619865,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0
+      },
+      "nonfinite": {
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "milepost": {
+          "min": 0.0,
+          "max": 80.43299999999995
+        },
+        "speed_kmh": {
+          "min": 5.583723588664318,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 378.11599685635025,
+          "max": 11420.806531703745
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "65d6fcde0b45": 103
+      }
+    },
+    "mainline_masked/validation/R2": {
+      "files": 105,
+      "bytes": 126131484,
+      "rows": 4985280,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 2030748,
+        "flow_vph": 2030748,
+        "occupancy": 2030748,
+        "density_occ_linear_vehpkm": 2030748,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0
+      },
+      "nonfinite": {
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "milepost": {
+          "min": 0.0,
+          "max": 80.43299999999995
+        },
+        "speed_kmh": {
+          "min": 6.401844749967703,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 376.35283390216665,
+          "max": 11989.841303045692
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "65d6fcde0b45": 105
+      }
+    },
+    "mainline_masked/validation/R3": {
+      "files": 102,
+      "bytes": 82132538,
+      "rows": 4164192,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 2290609,
+        "flow_vph": 2290609,
+        "occupancy": 2290609,
+        "density_occ_linear_vehpkm": 2290609,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0
+      },
+      "nonfinite": {
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "milepost": {
+          "min": 0.0,
+          "max": 80.43299999999995
+        },
+        "speed_kmh": {
+          "min": 6.597268052219891,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 400.5847200253648,
+          "max": 11683.265859075764
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "65d6fcde0b45": 102
+      }
+    },
+    "ramp_states/validation": {
+      "files": 310,
+      "bytes": 79964841,
+      "rows": 8678016,
+      "nulls": {
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "flow_vph": 1778135,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0
+      },
+      "nonfinite": {
+        "flow_vph": 0
+      },
+      "range_violations": {
+        "flow_vph< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "flow_vph": {
+          "min": 0.0,
+          "max": 657.3842547471655
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "731e609ba2d8": 310
+      }
+    },
+    "task1/private/sample_submission_state.csv": {
+      "files": 10,
+      "bytes": 209573880,
+      "rows": 3284419,
+      "nulls": {
+        "panel": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "mask_regime": 0,
+        "speed_kmh": 3284419,
+        "flow_vph": 3284419
+      },
+      "nonfinite": {
+        "speed_kmh": 0,
+        "flow_vph": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0
+      },
+      "ranges": {},
+      "schemas": {
+        "17d25c50aaa1": 10
+      }
+    },
+    "task1/validation/sample_submission_state.csv": {
+      "files": 10,
+      "bytes": 219991734,
+      "rows": 3451376,
+      "nulls": {
+        "panel": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "mask_regime": 0,
+        "speed_kmh": 3451376,
+        "flow_vph": 3451376
+      },
+      "nonfinite": {
+        "speed_kmh": 0,
+        "flow_vph": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0
+      },
+      "ranges": {},
+      "schemas": {
+        "17d25c50aaa1": 10
+      }
+    },
+    "task1/train/sample_submission_state.csv": {
+      "files": 10,
+      "bytes": 2027721675,
+      "rows": 31783763,
+      "nulls": {
+        "panel": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "link_id": 0,
+        "mask_regime": 0,
+        "speed_kmh": 31783763,
+        "flow_vph": 31783763
+      },
+      "nonfinite": {
+        "speed_kmh": 0,
+        "flow_vph": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0
+      },
+      "ranges": {},
+      "schemas": {
+        "17d25c50aaa1": 10
+      }
+    },
+    "root/sample_submission.csv": {
+      "files": 1,
+      "bytes": 152389313,
+      "rows": 6980503,
+      "nulls": {
+        "submission_id": 0,
+        "task": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "queue_pred": 0,
+        "path_flow": 0
+      },
+      "nonfinite": {
+        "submission_id": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "queue_pred": 0,
+        "path_flow": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0
+      },
+      "ranges": {
+        "submission_id": {
+          "min": 1.0,
+          "max": 6980503.0
+        },
+        "speed_kmh": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "flow_vph": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "path_flow": {
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "schemas": {
+        "c08ac8cd80ff": 1
+      }
+    },
+    "root/submission_key.csv": {
+      "files": 1,
+      "bytes": 642748735,
+      "rows": 6980503,
+      "nulls": {
+        "submission_id": 0,
+        "task": 0,
+        "split": 0,
+        "panel": 0,
+        "timestamp": 70708,
+        "station_id": 244708,
+        "link_id": 70708,
+        "mask_regime": 0,
+        "window_id": 0,
+        "departure_time": 6909795,
+        "path_id": 0,
+        "origin_zone": 6909795,
+        "destination_zone": 6909795
+      },
+      "nonfinite": {
+        "submission_id": 0,
+        "departure_time": 0,
+        "origin_zone": 0,
+        "destination_zone": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "submission_id": {
+          "min": 1.0,
+          "max": 6980503.0
+        }
+      },
+      "schemas": {
+        "943bacb1706a": 1
+      }
+    },
+    "task2/private/sample_submission_queue.csv": {
+      "files": 8,
+      "bytes": 4951512,
+      "rows": 87000,
+      "nulls": {
+        "window_id": 0,
+        "timestamp": 0,
+        "link_id": 0,
+        "queue_pred": 0
+      },
+      "nonfinite": {
+        "queue_pred": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "schemas": {
+        "cea18828e6f6": 8
+      }
+    },
+    "task2/private/window_history.parquet": {
+      "files": 8,
+      "bytes": 4450750,
+      "rows": 174000,
+      "nulls": {
+        "window_id": 0,
+        "timestamp": 0,
+        "link_id": 0,
+        "speed_kmh": 28741,
+        "flow_vph": 28741,
+        "occupancy": 28741,
+        "pct_observed": 0,
+        "is_score_eligible": 0
+      },
+      "nonfinite": {
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "speed_kmh": {
+          "min": 7.584051249056978,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 1091.6190832720401,
+          "max": 10772.264704969017
+        },
+        "occupancy": {
+          "min": 0.029308745753785864,
+          "max": 0.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "3ec1e0e7b3f6": 8
+      }
+    },
+    "task2/private/window_index.csv": {
+      "files": 8,
+      "bytes": 16349,
+      "rows": 80,
+      "nulls": {
+        "window_id": 0,
+        "panel": 0,
+        "family_id": 0,
+        "split": 0,
+        "date": 0,
+        "forecast_origin": 0,
+        "history_start": 0,
+        "history_end": 0,
+        "forecast_start": 0,
+        "forecast_end": 0,
+        "condition": 0,
+        "history_coverage": 0,
+        "future_coverage": 0
+      },
+      "nonfinite": {
+        "history_coverage": 0,
+        "future_coverage": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "history_coverage": {
+          "min": 0.7233,
+          "max": 0.8008
+        },
+        "future_coverage": {
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "schemas": {
+        "f27bdd615b6f": 8
+      }
+    },
+    "task2/train/sample_submission_queue.csv": {
+      "files": 8,
+      "bytes": 4777512,
+      "rows": 87000,
+      "nulls": {
+        "window_id": 0,
+        "timestamp": 0,
+        "link_id": 0,
+        "queue_pred": 0
+      },
+      "nonfinite": {
+        "queue_pred": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "schemas": {
+        "cea18828e6f6": 8
+      }
+    },
+    "task2/train/window_history.parquet": {
+      "files": 8,
+      "bytes": 4438136,
+      "rows": 174000,
+      "nulls": {
+        "window_id": 0,
+        "timestamp": 0,
+        "link_id": 0,
+        "speed_kmh": 28776,
+        "flow_vph": 28776,
+        "occupancy": 28776,
+        "pct_observed": 0,
+        "is_score_eligible": 0
+      },
+      "nonfinite": {
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "speed_kmh": {
+          "min": 9.328312764097351,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 1050.4848663177518,
+          "max": 11017.745195594725
+        },
+        "occupancy": {
+          "min": 0.023767217212582396,
+          "max": 0.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "3ec1e0e7b3f6": 8
+      }
+    },
+    "task2/train/window_index.csv": {
+      "files": 8,
+      "bytes": 16025,
+      "rows": 80,
+      "nulls": {
+        "window_id": 0,
+        "panel": 0,
+        "family_id": 0,
+        "split": 0,
+        "date": 0,
+        "forecast_origin": 0,
+        "history_start": 0,
+        "history_end": 0,
+        "forecast_start": 0,
+        "forecast_end": 0,
+        "condition": 0,
+        "history_coverage": 0,
+        "future_coverage": 0
+      },
+      "nonfinite": {
+        "history_coverage": 0,
+        "future_coverage": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "history_coverage": {
+          "min": 0.7346,
+          "max": 0.7992
+        },
+        "future_coverage": {
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "schemas": {
+        "f27bdd615b6f": 8
+      }
+    },
+    "task2/validation/sample_submission_queue.csv": {
+      "files": 8,
+      "bytes": 5212512,
+      "rows": 87000,
+      "nulls": {
+        "window_id": 0,
+        "timestamp": 0,
+        "link_id": 0,
+        "queue_pred": 0
+      },
+      "nonfinite": {
+        "queue_pred": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "schemas": {
+        "cea18828e6f6": 8
+      }
+    },
+    "task2/validation/window_history.parquet": {
+      "files": 8,
+      "bytes": 4449371,
+      "rows": 174000,
+      "nulls": {
+        "window_id": 0,
+        "timestamp": 0,
+        "link_id": 0,
+        "speed_kmh": 29085,
+        "flow_vph": 29085,
+        "occupancy": 29085,
+        "pct_observed": 0,
+        "is_score_eligible": 0
+      },
+      "nonfinite": {
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0
+      },
+      "range_violations": {
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "speed_kmh": {
+          "min": 15.273261640733176,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 1008.1558403101639,
+          "max": 11647.175604037804
+        },
+        "occupancy": {
+          "min": 0.02474534136703965,
+          "max": 0.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "schemas": {
+        "3ec1e0e7b3f6": 8
+      }
+    },
+    "task2/validation/window_index.csv": {
+      "files": 8,
+      "bytes": 16835,
+      "rows": 80,
+      "nulls": {
+        "window_id": 0,
+        "panel": 0,
+        "family_id": 0,
+        "split": 0,
+        "date": 0,
+        "forecast_origin": 0,
+        "history_start": 0,
+        "history_end": 0,
+        "forecast_start": 0,
+        "forecast_end": 0,
+        "condition": 0,
+        "history_coverage": 0,
+        "future_coverage": 0
+      },
+      "nonfinite": {
+        "history_coverage": 0,
+        "future_coverage": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "history_coverage": {
+          "min": 0.7212,
+          "max": 0.7922
+        },
+        "future_coverage": {
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "schemas": {
+        "f27bdd615b6f": 8
+      }
+    },
+    "task4/private/sample_submission_path_flow.csv": {
+      "files": 10,
+      "bytes": 1601991,
+      "rows": 35354,
+      "nulls": {
+        "panel": 0,
+        "departure_time": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "path_flow": 0
+      },
+      "nonfinite": {
+        "path_flow": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "path_flow": {
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "schemas": {
+        "6a3c8c08c33d": 10
+      }
+    },
+    "task4/private/synthetic_link_counts.csv": {
+      "files": 10,
+      "bytes": 56963,
+      "rows": 1531,
+      "nulls": {
+        "panel": 0,
+        "link_id": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "count": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "count": {
+          "min": 3232.208379976143,
+          "max": 8014.357910770765
+        }
+      },
+      "schemas": {
+        "be3de0d80824": 10
+      }
+    },
+    "task4/private/synthetic_weak_prior.csv": {
+      "files": 10,
+      "bytes": 2110116,
+      "rows": 35354,
+      "nulls": {
+        "panel": 0,
+        "departure_time": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "path_flow": 0
+      },
+      "nonfinite": {
+        "path_flow": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "path_flow": {
+          "min": 0.0585999691511532,
+          "max": 2382.6841917145684
+        }
+      },
+      "schemas": {
+        "6a3c8c08c33d": 10
+      }
+    },
+    "task4/train/sample_submission_path_flow.csv": {
+      "files": 10,
+      "bytes": 1531283,
+      "rows": 35354,
+      "nulls": {
+        "panel": 0,
+        "departure_time": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "path_flow": 0
+      },
+      "nonfinite": {
+        "path_flow": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "path_flow": {
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "schemas": {
+        "6a3c8c08c33d": 10
+      }
+    },
+    "task4/train/synthetic_link_counts.csv": {
+      "files": 10,
+      "bytes": 56970,
+      "rows": 1531,
+      "nulls": {
+        "panel": 0,
+        "link_id": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "count": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "count": {
+          "min": 2768.829712517384,
+          "max": 8259.614703149888
+        }
+      },
+      "schemas": {
+        "be3de0d80824": 10
+      }
+    },
+    "task4/train/synthetic_weak_prior.csv": {
+      "files": 10,
+      "bytes": 2039511,
+      "rows": 35354,
+      "nulls": {
+        "panel": 0,
+        "departure_time": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "path_flow": 0
+      },
+      "nonfinite": {
+        "path_flow": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "path_flow": {
+          "min": 0.1204183742159301,
+          "max": 2017.2473295718896
+        }
+      },
+      "schemas": {
+        "6a3c8c08c33d": 10
+      }
+    },
+    "task4/validation/sample_submission_path_flow.csv": {
+      "files": 10,
+      "bytes": 1708053,
+      "rows": 35354,
+      "nulls": {
+        "panel": 0,
+        "departure_time": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "path_flow": 0
+      },
+      "nonfinite": {
+        "path_flow": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "path_flow": {
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "schemas": {
+        "6a3c8c08c33d": 10
+      }
+    },
+    "task4/validation/synthetic_link_counts.csv": {
+      "files": 10,
+      "bytes": 56936,
+      "rows": 1531,
+      "nulls": {
+        "panel": 0,
+        "link_id": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "count": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "count": {
+          "min": 2711.779143077218,
+          "max": 7890.684569655497
+        }
+      },
+      "schemas": {
+        "be3de0d80824": 10
+      }
+    },
+    "task4/validation/synthetic_weak_prior.csv": {
+      "files": 10,
+      "bytes": 2216049,
+      "rows": 35354,
+      "nulls": {
+        "panel": 0,
+        "departure_time": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "path_flow": 0
+      },
+      "nonfinite": {
+        "path_flow": 0
+      },
+      "range_violations": {},
+      "ranges": {
+        "path_flow": {
+          "min": 0.0475577530027955,
+          "max": 2267.2462240565783
+        }
+      },
+      "schemas": {
+        "6a3c8c08c33d": 10
+      }
+    }
+  },
+  "panels": {
+    "D12_I405_N": {
+      "files": 960,
+      "bytes": 657967802,
+      "rows": 22987842,
+      "nulls": {
+        "link_id": 0,
+        "path_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "mainline_link_id": 0,
+        "incoming_link_ids": 0,
+        "outgoing_link_ids": 0,
+        "on_ramp_link_ids": 60,
+        "off_ramp_link_ids": 70,
+        "incoming_has_sensor": 0,
+        "outgoing_has_sensor": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "detector_id": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "link_seq": 0,
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 6950903,
+        "flow_vph": 8015235,
+        "occupancy": 4761549,
+        "density_occ_linear_vehpkm": 4761549,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0,
+        "panel": 0,
+        "departure_time": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0,
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.009,
+          "max": 7.771
+        },
+        "lanes": {
+          "min": 1.0,
+          "max": 8.0
+        },
+        "free_speed_kmh": {
+          "min": 105.0,
+          "max": 120.9
+        },
+        "capacity_vph": {
+          "min": 2000.0,
+          "max": 21326.4
+        },
+        "critical_density": {
+          "min": 54.66447140381282,
+          "max": 184.3249783923941
+        },
+        "k_jam": {
+          "min": 300.0,
+          "max": 800.0
+        },
+        "order_index": {
+          "min": 0.0,
+          "max": 88.0
+        },
+        "from_node": {
+          "min": 1.0,
+          "max": 136.0
+        },
+        "to_node": {
+          "min": 2.0,
+          "max": 132.0
+        },
+        "has_sensor": {
+          "min": 0.0,
+          "max": 1.0
+        },
+        "n_incoming": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "n_outgoing": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_incoming_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "free_flow_speed_kmh": {
+          "min": 105.0,
+          "max": 105.0
+        },
+        "milepost": {
+          "min": 0.0,
+          "max": 45.28200000000002
+        },
+        "speed_kmh": {
+          "min": 7.143023448263593,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 0.0,
+          "max": 11876.439287063447
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        },
+        "path_flow": {
+          "min": 0.0,
+          "max": 1819.3299686499383
+        },
+        "count": {
+          "min": 5708.606310789088,
+          "max": 7534.1301746281215
+        }
+      },
+      "schemas": {
+        "505812d5a68d": 1,
+        "f294ae1c9cad": 1,
+        "8b5dee521c1a": 1,
+        "201f6d9e4d86": 1,
+        "63968a8fe950": 2,
+        "92abe84d7a2d": 1,
+        "65d6fcde0b45": 334,
+        "731e609ba2d8": 334,
+        "18663cc86003": 273,
+        "17d25c50aaa1": 3,
+        "6a3c8c08c33d": 6,
+        "be3de0d80824": 3
+      }
+    },
+    "D12_I405_S": {
+      "files": 960,
+      "bytes": 345540108,
+      "rows": 13390548,
+      "nulls": {
+        "link_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "mainline_link_id": 0,
+        "incoming_link_ids": 0,
+        "outgoing_link_ids": 0,
+        "on_ramp_link_ids": 20,
+        "off_ramp_link_ids": 26,
+        "incoming_has_sensor": 0,
+        "outgoing_has_sensor": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "detector_id": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "link_seq": 0,
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 3569847,
+        "flow_vph": 4496210,
+        "occupancy": 2420747,
+        "density_occ_linear_vehpkm": 2420747,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0,
+        "panel": 0,
+        "departure_time": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0,
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.042,
+          "max": 7.589
+        },
+        "lanes": {
+          "min": 1.0,
+          "max": 8.0
+        },
+        "free_speed_kmh": {
+          "min": 105.0,
+          "max": 121.3
+        },
+        "capacity_vph": {
+          "min": 2000.0,
+          "max": 20822.4
+        },
+        "critical_density": {
+          "min": 69.55613577023499,
+          "max": 180.43674176776423
+        },
+        "k_jam": {
+          "min": 400.0,
+          "max": 800.0
+        },
+        "order_index": {
+          "min": 0.0,
+          "max": 43.0
+        },
+        "from_node": {
+          "min": 1.0,
+          "max": 133.0
+        },
+        "to_node": {
+          "min": 2.0,
+          "max": 135.0
+        },
+        "has_sensor": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "n_incoming": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_incoming_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "free_flow_speed_kmh": {
+          "min": 105.0,
+          "max": 105.0
+        },
+        "milepost": {
+          "min": 0.0,
+          "max": 31.722000000000005
+        },
+        "speed_kmh": {
+          "min": 6.319895961489723,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 0.0,
+          "max": 12503.791330324615
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        },
+        "path_flow": {
+          "min": 0.0,
+          "max": 1734.3259299420995
+        },
+        "count": {
+          "min": 6578.372564279806,
+          "max": 7947.610022277198
+        }
+      },
+      "schemas": {
+        "19f80b421708": 1,
+        "45b300269ba2": 1,
+        "201f6d9e4d86": 1,
+        "63968a8fe950": 2,
+        "505812d5a68d": 1,
+        "92abe84d7a2d": 1,
+        "65d6fcde0b45": 334,
+        "731e609ba2d8": 334,
+        "18663cc86003": 273,
+        "17d25c50aaa1": 3,
+        "6a3c8c08c33d": 6,
+        "be3de0d80824": 3
+      }
+    },
+    "D12_I5_N": {
+      "files": 969,
+      "bytes": 1821021237,
+      "rows": 62719781,
+      "nulls": {
+        "link_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "mainline_link_id": 0,
+        "incoming_link_ids": 0,
+        "outgoing_link_ids": 0,
+        "on_ramp_link_ids": 202,
+        "off_ramp_link_ids": 215,
+        "incoming_has_sensor": 0,
+        "outgoing_has_sensor": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "detector_id": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "link_seq": 0,
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 20090003,
+        "flow_vph": 22297506,
+        "occupancy": 13809702,
+        "density_occ_linear_vehpkm": 13794384,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0,
+        "panel": 0,
+        "window_id": 0,
+        "queue_pred": 0,
+        "family_id": 0,
+        "split": 0,
+        "forecast_origin": 0,
+        "history_start": 0,
+        "history_end": 0,
+        "forecast_start": 0,
+        "forecast_end": 0,
+        "condition": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "departure_time": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0,
+        "queue_pred": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0,
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.009,
+          "max": 1.798
+        },
+        "lanes": {
+          "min": 1.0,
+          "max": 9.0
+        },
+        "free_speed_kmh": {
+          "min": 105.0,
+          "max": 124.6
+        },
+        "capacity_vph": {
+          "min": 2000.0,
+          "max": 18000.0
+        },
+        "critical_density": {
+          "min": 53.7395744680851,
+          "max": 126.77452667814111
+        },
+        "k_jam": {
+          "min": 300.0,
+          "max": 600.0
+        },
+        "order_index": {
+          "min": 0.0,
+          "max": 257.0
+        },
+        "from_node": {
+          "min": 1.0,
+          "max": 259.0
+        },
+        "to_node": {
+          "min": 1.0,
+          "max": 259.0
+        },
+        "has_sensor": {
+          "min": 0.0,
+          "max": 1.0
+        },
+        "n_incoming": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "n_outgoing": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_incoming_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "free_flow_speed_kmh": {
+          "min": 105.0,
+          "max": 105.0
+        },
+        "milepost": {
+          "min": 0.0,
+          "max": 71.27099999999999
+        },
+        "speed_kmh": {
+          "min": 5.168319765588235,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 0.0,
+          "max": 11195.175714681709
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        },
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "history_coverage": {
+          "min": 0.738,
+          "max": 0.78
+        },
+        "future_coverage": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "path_flow": {
+          "min": 0.0,
+          "max": 2267.2462240565783
+        },
+        "count": {
+          "min": 3457.5682375086103,
+          "max": 8259.614703149888
+        }
+      },
+      "schemas": {
+        "8b5dee521c1a": 1,
+        "f294ae1c9cad": 1,
+        "201f6d9e4d86": 1,
+        "63968a8fe950": 2,
+        "92abe84d7a2d": 1,
+        "65d6fcde0b45": 334,
+        "505812d5a68d": 1,
+        "731e609ba2d8": 334,
+        "18663cc86003": 273,
+        "17d25c50aaa1": 3,
+        "cea18828e6f6": 3,
+        "3ec1e0e7b3f6": 3,
+        "f27bdd615b6f": 3,
+        "6a3c8c08c33d": 6,
+        "be3de0d80824": 3
+      }
+    },
+    "D12_I5_S": {
+      "files": 969,
+      "bytes": 755796127,
+      "rows": 30859229,
+      "nulls": {
+        "link_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "mainline_link_id": 0,
+        "incoming_link_ids": 0,
+        "outgoing_link_ids": 0,
+        "on_ramp_link_ids": 50,
+        "off_ramp_link_ids": 54,
+        "incoming_has_sensor": 0,
+        "outgoing_has_sensor": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "detector_id": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0,
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 7866293,
+        "flow_vph": 9975246,
+        "occupancy": 5392602,
+        "density_occ_linear_vehpkm": 5386782,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "link_seq": 0,
+        "panel": 0,
+        "window_id": 0,
+        "queue_pred": 0,
+        "family_id": 0,
+        "split": 0,
+        "forecast_origin": 0,
+        "history_start": 0,
+        "history_end": 0,
+        "forecast_start": 0,
+        "forecast_end": 0,
+        "condition": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "departure_time": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0,
+        "queue_pred": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0,
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.041,
+          "max": 2.093
+        },
+        "lanes": {
+          "min": 3.0,
+          "max": 8.0
+        },
+        "free_speed_kmh": {
+          "min": 105.0,
+          "max": 126.2
+        },
+        "capacity_vph": {
+          "min": 6336.0,
+          "max": 16000.0
+        },
+        "critical_density": {
+          "min": 54.786632390745496,
+          "max": 110.44067796610167
+        },
+        "k_jam": {
+          "min": 300.0,
+          "max": 600.0
+        },
+        "order_index": {
+          "min": 0.0,
+          "max": 99.0
+        },
+        "from_node": {
+          "min": 4.0,
+          "max": 281.0
+        },
+        "to_node": {
+          "min": 2.0,
+          "max": 279.0
+        },
+        "has_sensor": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "n_incoming": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_incoming_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "free_flow_speed_kmh": {
+          "min": 105.0,
+          "max": 105.0
+        },
+        "milepost": {
+          "min": 0.0,
+          "max": 44.54100000000001
+        },
+        "speed_kmh": {
+          "min": 4.925968788098993,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 0.0,
+          "max": 11578.4873959847
+        },
+        "occupancy": {
+          "min": 0.003449571156064613,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.9831277794784147,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        },
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "history_coverage": {
+          "min": 0.7342,
+          "max": 0.8008
+        },
+        "future_coverage": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "path_flow": {
+          "min": 0.0,
+          "max": 2017.2473295718896
+        },
+        "count": {
+          "min": 3788.820590285237,
+          "max": 7654.897339909663
+        }
+      },
+      "schemas": {
+        "19f80b421708": 1,
+        "45b300269ba2": 1,
+        "201f6d9e4d86": 1,
+        "63968a8fe950": 2,
+        "65d6fcde0b45": 334,
+        "92abe84d7a2d": 1,
+        "505812d5a68d": 1,
+        "731e609ba2d8": 334,
+        "18663cc86003": 273,
+        "17d25c50aaa1": 3,
+        "cea18828e6f6": 3,
+        "3ec1e0e7b3f6": 3,
+        "f27bdd615b6f": 3,
+        "6a3c8c08c33d": 6,
+        "be3de0d80824": 3
+      }
+    },
+    "D7_I10_E": {
+      "files": 969,
+      "bytes": 1080917162,
+      "rows": 40670711,
+      "nulls": {
+        "link_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "mainline_link_id": 0,
+        "incoming_link_ids": 0,
+        "outgoing_link_ids": 0,
+        "on_ramp_link_ids": 85,
+        "off_ramp_link_ids": 94,
+        "incoming_has_sensor": 0,
+        "outgoing_has_sensor": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "detector_id": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0,
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 11169036,
+        "flow_vph": 13455379,
+        "occupancy": 7712849,
+        "density_occ_linear_vehpkm": 7703783,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "link_seq": 0,
+        "panel": 0,
+        "window_id": 0,
+        "queue_pred": 0,
+        "family_id": 0,
+        "split": 0,
+        "forecast_origin": 0,
+        "history_start": 0,
+        "history_end": 0,
+        "forecast_start": 0,
+        "forecast_end": 0,
+        "condition": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "departure_time": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0,
+        "queue_pred": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0,
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.006,
+          "max": 3.082
+        },
+        "lanes": {
+          "min": 1.0,
+          "max": 6.0
+        },
+        "free_speed_kmh": {
+          "min": 88.0,
+          "max": 128.1
+        },
+        "capacity_vph": {
+          "min": 2000.0,
+          "max": 13161.6
+        },
+        "critical_density": {
+          "min": 50.941592920353976,
+          "max": 115.1496062992126
+        },
+        "k_jam": {
+          "min": 101.69761273209548,
+          "max": 600.0
+        },
+        "order_index": {
+          "min": 0.0,
+          "max": 145.0
+        },
+        "from_node": {
+          "min": 3.0,
+          "max": 348.0
+        },
+        "to_node": {
+          "min": 1.0,
+          "max": 346.0
+        },
+        "has_sensor": {
+          "min": 0.0,
+          "max": 1.0
+        },
+        "n_incoming": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "n_outgoing": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "n_incoming_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing_no_sensor": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "free_flow_speed_kmh": {
+          "min": 88.0,
+          "max": 105.0
+        },
+        "milepost": {
+          "min": 0.0,
+          "max": 55.134999999999984
+        },
+        "speed_kmh": {
+          "min": 5.808958125402813,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 0.0,
+          "max": 9492.715577151414
+        },
+        "occupancy": {
+          "min": 0.008495969654779898,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 2.421351351612271,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        },
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "history_coverage": {
+          "min": 0.7266,
+          "max": 0.7831
+        },
+        "future_coverage": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "path_flow": {
+          "min": 0.0,
+          "max": 1919.557834405356
+        },
+        "count": {
+          "min": 3232.208379976143,
+          "max": 6544.109173608371
+        }
+      },
+      "schemas": {
+        "8b5dee521c1a": 1,
+        "f294ae1c9cad": 1,
+        "201f6d9e4d86": 1,
+        "63968a8fe950": 2,
+        "65d6fcde0b45": 334,
+        "92abe84d7a2d": 1,
+        "505812d5a68d": 1,
+        "731e609ba2d8": 334,
+        "18663cc86003": 273,
+        "17d25c50aaa1": 3,
+        "cea18828e6f6": 3,
+        "3ec1e0e7b3f6": 3,
+        "f27bdd615b6f": 3,
+        "6a3c8c08c33d": 6,
+        "be3de0d80824": 3
+      }
+    },
+    "D7_I10_W": {
+      "files": 969,
+      "bytes": 828302322,
+      "rows": 33020206,
+      "nulls": {
+        "link_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "mainline_link_id": 0,
+        "incoming_link_ids": 0,
+        "outgoing_link_ids": 0,
+        "on_ramp_link_ids": 47,
+        "off_ramp_link_ids": 56,
+        "incoming_has_sensor": 0,
+        "outgoing_has_sensor": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "detector_id": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0,
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 8308109,
+        "flow_vph": 10574742,
+        "occupancy": 5715329,
+        "density_occ_linear_vehpkm": 5709108,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "link_seq": 0,
+        "panel": 0,
+        "window_id": 0,
+        "queue_pred": 0,
+        "family_id": 0,
+        "split": 0,
+        "forecast_origin": 0,
+        "history_start": 0,
+        "history_end": 0,
+        "forecast_start": 0,
+        "forecast_end": 0,
+        "condition": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "departure_time": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0,
+        "queue_pred": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0,
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.011,
+          "max": 2.492
+        },
+        "lanes": {
+          "min": 1.0,
+          "max": 6.0
+        },
+        "free_speed_kmh": {
+          "min": 88.0,
+          "max": 125.7
+        },
+        "capacity_vph": {
+          "min": 2000.0,
+          "max": 12000.0
+        },
+        "critical_density": {
+          "min": 55.56311548791405,
+          "max": 95.32894736842104
+        },
+        "k_jam": {
+          "min": 300.0,
+          "max": 600.0
+        },
+        "order_index": {
+          "min": 0.0,
+          "max": 106.0
+        },
+        "from_node": {
+          "min": 1.0,
+          "max": 403.0
+        },
+        "to_node": {
+          "min": 2.0,
+          "max": 401.0
+        },
+        "has_sensor": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "n_incoming": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "n_outgoing": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_incoming_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "free_flow_speed_kmh": {
+          "min": 88.0,
+          "max": 105.0
+        },
+        "milepost": {
+          "min": 0.0,
+          "max": 48.651
+        },
+        "speed_kmh": {
+          "min": 5.583723588664318,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 0.0,
+          "max": 9309.901135023738
+        },
+        "occupancy": {
+          "min": 0.0029803956472000126,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.8494127594520036,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        },
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "history_coverage": {
+          "min": 0.7368,
+          "max": 0.7897
+        },
+        "future_coverage": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "path_flow": {
+          "min": 0.0,
+          "max": 1913.0417355096015
+        },
+        "count": {
+          "min": 2910.064695145049,
+          "max": 6761.29783521005
+        }
+      },
+      "schemas": {
+        "19f80b421708": 1,
+        "45b300269ba2": 1,
+        "201f6d9e4d86": 1,
+        "63968a8fe950": 2,
+        "65d6fcde0b45": 334,
+        "92abe84d7a2d": 1,
+        "505812d5a68d": 1,
+        "731e609ba2d8": 334,
+        "18663cc86003": 273,
+        "17d25c50aaa1": 3,
+        "cea18828e6f6": 3,
+        "3ec1e0e7b3f6": 3,
+        "f27bdd615b6f": 3,
+        "6a3c8c08c33d": 6,
+        "be3de0d80824": 3
+      }
+    },
+    "D7_I210_E": {
+      "files": 969,
+      "bytes": 2141221039,
+      "rows": 69099036,
+      "nulls": {
+        "link_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "mainline_link_id": 0,
+        "incoming_link_ids": 0,
+        "outgoing_link_ids": 0,
+        "on_ramp_link_ids": 244,
+        "off_ramp_link_ids": 257,
+        "incoming_has_sensor": 0,
+        "outgoing_has_sensor": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "detector_id": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "link_seq": 0,
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 23199783,
+        "flow_vph": 25131348,
+        "occupancy": 15932534,
+        "density_occ_linear_vehpkm": 15914873,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0,
+        "panel": 0,
+        "window_id": 0,
+        "queue_pred": 0,
+        "family_id": 0,
+        "split": 0,
+        "forecast_origin": 0,
+        "history_start": 0,
+        "history_end": 0,
+        "forecast_start": 0,
+        "forecast_end": 0,
+        "condition": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "departure_time": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0,
+        "queue_pred": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0,
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.008,
+          "max": 3.894
+        },
+        "lanes": {
+          "min": 1.0,
+          "max": 7.0
+        },
+        "free_speed_kmh": {
+          "min": 105.0,
+          "max": 123.4
+        },
+        "capacity_vph": {
+          "min": 2000.0,
+          "max": 14000.0
+        },
+        "critical_density": {
+          "min": 37.79847586790856,
+          "max": 101.43436123348016
+        },
+        "k_jam": {
+          "min": 100.37314734088928,
+          "max": 600.0
+        },
+        "order_index": {
+          "min": 0.0,
+          "max": 296.0
+        },
+        "from_node": {
+          "min": 1.0,
+          "max": 323.0
+        },
+        "to_node": {
+          "min": 2.0,
+          "max": 323.0
+        },
+        "has_sensor": {
+          "min": 0.0,
+          "max": 1.0
+        },
+        "n_incoming": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "n_incoming_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "free_flow_speed_kmh": {
+          "min": 105.0,
+          "max": 105.0
+        },
+        "milepost": {
+          "min": 0.0,
+          "max": 80.43299999999995
+        },
+        "speed_kmh": {
+          "min": 7.816415004940979,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 0.0,
+          "max": 9831.139994648494
+        },
+        "occupancy": {
+          "min": 0.0,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.0,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        },
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "history_coverage": {
+          "min": 0.7472,
+          "max": 0.7854
+        },
+        "future_coverage": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "path_flow": {
+          "min": 0.0,
+          "max": 1271.621203089538
+        },
+        "count": {
+          "min": 2711.779143077218,
+          "max": 5663.73211150363
+        }
+      },
+      "schemas": {
+        "8b5dee521c1a": 1,
+        "f294ae1c9cad": 1,
+        "201f6d9e4d86": 1,
+        "63968a8fe950": 2,
+        "92abe84d7a2d": 1,
+        "65d6fcde0b45": 334,
+        "505812d5a68d": 1,
+        "731e609ba2d8": 334,
+        "18663cc86003": 273,
+        "17d25c50aaa1": 3,
+        "cea18828e6f6": 3,
+        "3ec1e0e7b3f6": 3,
+        "f27bdd615b6f": 3,
+        "6a3c8c08c33d": 6,
+        "be3de0d80824": 3
+      }
+    },
+    "D7_I210_W": {
+      "files": 969,
+      "bytes": 645611290,
+      "rows": 26822886,
+      "nulls": {
+        "link_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "mainline_link_id": 0,
+        "incoming_link_ids": 0,
+        "outgoing_link_ids": 0,
+        "on_ramp_link_ids": 23,
+        "off_ramp_link_ids": 38,
+        "incoming_has_sensor": 0,
+        "outgoing_has_sensor": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "detector_id": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0,
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 6231294,
+        "flow_vph": 8340247,
+        "occupancy": 4297385,
+        "density_occ_linear_vehpkm": 4292478,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "link_seq": 0,
+        "panel": 0,
+        "window_id": 0,
+        "queue_pred": 0,
+        "family_id": 0,
+        "split": 0,
+        "forecast_origin": 0,
+        "history_start": 0,
+        "history_end": 0,
+        "forecast_start": 0,
+        "forecast_end": 0,
+        "condition": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "departure_time": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0,
+        "queue_pred": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0,
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.014,
+          "max": 4.331
+        },
+        "lanes": {
+          "min": 1.0,
+          "max": 6.0
+        },
+        "free_speed_kmh": {
+          "min": 104.9,
+          "max": 127.3
+        },
+        "capacity_vph": {
+          "min": 2000.0,
+          "max": 12412.8
+        },
+        "critical_density": {
+          "min": 42.15249780893952,
+          "max": 106.27397260273972
+        },
+        "k_jam": {
+          "min": 200.0,
+          "max": 600.0
+        },
+        "order_index": {
+          "min": 0.0,
+          "max": 80.0
+        },
+        "from_node": {
+          "min": 1.0,
+          "max": 310.0
+        },
+        "to_node": {
+          "min": 2.0,
+          "max": 311.0
+        },
+        "has_sensor": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "n_incoming": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_incoming_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "free_flow_speed_kmh": {
+          "min": 105.0,
+          "max": 105.0
+        },
+        "milepost": {
+          "min": 0.0,
+          "max": 42.952999999999996
+        },
+        "speed_kmh": {
+          "min": 5.745999142569069,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 0.0,
+          "max": 9665.672016004879
+        },
+        "occupancy": {
+          "min": 0.0013924515133085843,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.39684868129294654,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        },
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "history_coverage": {
+          "min": 0.7212,
+          "max": 0.7922
+        },
+        "future_coverage": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "path_flow": {
+          "min": 0.0,
+          "max": 1795.003641220893
+        },
+        "count": {
+          "min": 3386.4272587769788,
+          "max": 6642.785207123521
+        }
+      },
+      "schemas": {
+        "19f80b421708": 1,
+        "45b300269ba2": 1,
+        "201f6d9e4d86": 1,
+        "63968a8fe950": 2,
+        "65d6fcde0b45": 334,
+        "92abe84d7a2d": 1,
+        "505812d5a68d": 1,
+        "731e609ba2d8": 334,
+        "18663cc86003": 273,
+        "17d25c50aaa1": 3,
+        "cea18828e6f6": 3,
+        "3ec1e0e7b3f6": 3,
+        "f27bdd615b6f": 3,
+        "6a3c8c08c33d": 6,
+        "be3de0d80824": 3
+      }
+    },
+    "D7_I405_N": {
+      "files": 969,
+      "bytes": 2465356603,
+      "rows": 80849928,
+      "nulls": {
+        "link_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "mainline_link_id": 0,
+        "incoming_link_ids": 0,
+        "outgoing_link_ids": 0,
+        "on_ramp_link_ids": 297,
+        "off_ramp_link_ids": 310,
+        "incoming_has_sensor": 0,
+        "outgoing_has_sensor": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "detector_id": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "link_seq": 0,
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 27332718,
+        "flow_vph": 29362833,
+        "occupancy": 18799210,
+        "density_occ_linear_vehpkm": 18778100,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0,
+        "panel": 0,
+        "window_id": 0,
+        "queue_pred": 0,
+        "family_id": 0,
+        "split": 0,
+        "forecast_origin": 0,
+        "history_start": 0,
+        "history_end": 0,
+        "forecast_start": 0,
+        "forecast_end": 0,
+        "condition": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "departure_time": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0,
+        "queue_pred": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0,
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.001,
+          "max": 1.5
+        },
+        "lanes": {
+          "min": 1.0,
+          "max": 7.0
+        },
+        "free_speed_kmh": {
+          "min": 105.0,
+          "max": 127.3
+        },
+        "capacity_vph": {
+          "min": 2000.0,
+          "max": 14227.2
+        },
+        "critical_density": {
+          "min": 50.31924072476272,
+          "max": 116.8586387434555
+        },
+        "k_jam": {
+          "min": 300.0,
+          "max": 600.0
+        },
+        "order_index": {
+          "min": 0.0,
+          "max": 351.0
+        },
+        "from_node": {
+          "min": 1.0,
+          "max": 431.0
+        },
+        "to_node": {
+          "min": 1.0,
+          "max": 431.0
+        },
+        "has_sensor": {
+          "min": 0.0,
+          "max": 1.0
+        },
+        "n_incoming": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_incoming_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_outgoing_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "free_flow_speed_kmh": {
+          "min": 105.0,
+          "max": 105.0
+        },
+        "milepost": {
+          "min": 0.0,
+          "max": 66.30900000000003
+        },
+        "speed_kmh": {
+          "min": 6.643110406724027,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 0.0,
+          "max": 12347.243562063764
+        },
+        "occupancy": {
+          "min": 0.002505678278785693,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 0.7141183094539225,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        },
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "history_coverage": {
+          "min": 0.7464,
+          "max": 0.7732
+        },
+        "future_coverage": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "path_flow": {
+          "min": 0.0,
+          "max": 2382.6841917145684
+        },
+        "count": {
+          "min": 3185.672680445101,
+          "max": 8014.357910770765
+        }
+      },
+      "schemas": {
+        "8b5dee521c1a": 1,
+        "f294ae1c9cad": 1,
+        "201f6d9e4d86": 1,
+        "63968a8fe950": 2,
+        "92abe84d7a2d": 1,
+        "65d6fcde0b45": 334,
+        "505812d5a68d": 1,
+        "731e609ba2d8": 334,
+        "18663cc86003": 273,
+        "17d25c50aaa1": 3,
+        "cea18828e6f6": 3,
+        "3ec1e0e7b3f6": 3,
+        "f27bdd615b6f": 3,
+        "6a3c8c08c33d": 6,
+        "be3de0d80824": 3
+      }
+    },
+    "D7_I405_S": {
+      "files": 969,
+      "bytes": 850889803,
+      "rows": 33289728,
+      "nulls": {
+        "link_id": 0,
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "ramp_link_id": 0,
+        "ramp_type": 0,
+        "nearest_mainline_link_id": 0,
+        "mainline_link_id": 0,
+        "incoming_link_ids": 0,
+        "outgoing_link_ids": 0,
+        "on_ramp_link_ids": 48,
+        "off_ramp_link_ids": 60,
+        "incoming_has_sensor": 0,
+        "outgoing_has_sensor": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "detector_id": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "corridor_id": 0,
+        "date": 0,
+        "timestamp": 0,
+        "station_id": 0,
+        "milepost": 0,
+        "direction": 0,
+        "speed_kmh": 8465792,
+        "flow_vph": 10693004,
+        "occupancy": 5822313,
+        "density_occ_linear_vehpkm": 5815814,
+        "pct_observed": 0,
+        "is_observed": 0,
+        "is_imputed": 0,
+        "is_score_eligible": 0,
+        "is_missing": 0,
+        "mask_regime": 0,
+        "path_id": 0,
+        "origin_zone": 0,
+        "destination_zone": 0,
+        "link_seq": 0,
+        "panel": 0,
+        "window_id": 0,
+        "queue_pred": 0,
+        "family_id": 0,
+        "split": 0,
+        "forecast_origin": 0,
+        "history_start": 0,
+        "history_end": 0,
+        "forecast_start": 0,
+        "forecast_end": 0,
+        "condition": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "departure_time": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "nonfinite": {
+        "length_km": 0,
+        "lanes": 0,
+        "free_speed_kmh": 0,
+        "capacity_vph": 0,
+        "critical_density": 0,
+        "k_jam": 0,
+        "order_index": 0,
+        "from_node": 0,
+        "to_node": 0,
+        "has_sensor": 0,
+        "n_incoming": 0,
+        "n_outgoing": 0,
+        "n_incoming_no_sensor": 0,
+        "n_outgoing_no_sensor": 0,
+        "free_flow_speed_kmh": 0,
+        "milepost": 0,
+        "speed_kmh": 0,
+        "flow_vph": 0,
+        "occupancy": 0,
+        "density_occ_linear_vehpkm": 0,
+        "queue_pred": 0,
+        "history_coverage": 0,
+        "future_coverage": 0,
+        "path_flow": 0,
+        "count": 0
+      },
+      "range_violations": {
+        "length_km< 0.0": 0,
+        "lanes< 1.0": 0,
+        "speed_kmh< 0.0": 0,
+        "flow_vph< 0.0": 0,
+        "occupancy< 0.0": 0,
+        "pct_observed< 0.0": 0,
+        "pct_observed> 100.0": 0
+      },
+      "ranges": {
+        "length_km": {
+          "min": 0.018,
+          "max": 1.724
+        },
+        "lanes": {
+          "min": 1.0,
+          "max": 6.0
+        },
+        "free_speed_kmh": {
+          "min": 105.0,
+          "max": 122.5
+        },
+        "capacity_vph": {
+          "min": 2000.0,
+          "max": 13132.8
+        },
+        "critical_density": {
+          "min": 53.29626411815812,
+          "max": 115.30827067669172
+        },
+        "k_jam": {
+          "min": 300.0,
+          "max": 600.0
+        },
+        "order_index": {
+          "min": 0.0,
+          "max": 108.0
+        },
+        "from_node": {
+          "min": 1.0,
+          "max": 436.0
+        },
+        "to_node": {
+          "min": 1.0,
+          "max": 435.0
+        },
+        "has_sensor": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "n_incoming": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "n_outgoing": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "n_incoming_no_sensor": {
+          "min": 1.0,
+          "max": 3.0
+        },
+        "n_outgoing_no_sensor": {
+          "min": 1.0,
+          "max": 2.0
+        },
+        "free_flow_speed_kmh": {
+          "min": 105.0,
+          "max": 105.0
+        },
+        "milepost": {
+          "min": 0.0,
+          "max": 41.31499999999998
+        },
+        "speed_kmh": {
+          "min": 6.327091896277184,
+          "max": 120.74999999999999
+        },
+        "flow_vph": {
+          "min": 0.0,
+          "max": 9779.20740169153
+        },
+        "occupancy": {
+          "min": 0.004699268596923822,
+          "max": 0.75
+        },
+        "density_occ_linear_vehpkm": {
+          "min": 1.3392915501232894,
+          "max": 213.75
+        },
+        "pct_observed": {
+          "min": 0,
+          "max": 100
+        },
+        "is_observed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_imputed": {
+          "min": 0,
+          "max": 1
+        },
+        "is_score_eligible": {
+          "min": 0,
+          "max": 1
+        },
+        "is_missing": {
+          "min": 0,
+          "max": 1
+        },
+        "queue_pred": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "history_coverage": {
+          "min": 0.7454,
+          "max": 0.7859
+        },
+        "future_coverage": {
+          "min": 1.0,
+          "max": 1.0
+        },
+        "path_flow": {
+          "min": 0.0,
+          "max": 2013.637891260103
+        },
+        "count": {
+          "min": 4138.091486952579,
+          "max": 7187.236228882871
+        }
+      },
+      "schemas": {
+        "19f80b421708": 1,
+        "45b300269ba2": 1,
+        "63968a8fe950": 2,
+        "201f6d9e4d86": 1,
+        "65d6fcde0b45": 334,
+        "92abe84d7a2d": 1,
+        "505812d5a68d": 1,
+        "731e609ba2d8": 334,
+        "18663cc86003": 273,
+        "17d25c50aaa1": 3,
+        "cea18828e6f6": 3,
+        "3ec1e0e7b3f6": 3,
+        "f27bdd615b6f": 3,
+        "6a3c8c08c33d": 6,
+        "be3de0d80824": 3
+      }
+    }
+  },
+  "errors": [],
+  "range_violations": {
+    "length_km< 0.0": 0,
+    "lanes< 1.0": 0,
+    "speed_kmh< 0.0": 0,
+    "flow_vph< 0.0": 0,
+    "occupancy< 0.0": 0,
+    "pct_observed< 0.0": 0,
+    "pct_observed> 100.0": 0
+  },
+  "nonfinite": {
+    "length_km": 0,
+    "lanes": 0,
+    "free_speed_kmh": 0,
+    "capacity_vph": 0,
+    "critical_density": 0,
+    "k_jam": 0,
+    "order_index": 0,
+    "from_node": 0,
+    "to_node": 0,
+    "has_sensor": 0,
+    "n_incoming": 0,
+    "n_outgoing": 0,
+    "n_incoming_no_sensor": 0,
+    "n_outgoing_no_sensor": 0,
+    "free_flow_speed_kmh": 0,
+    "milepost": 0,
+    "speed_kmh": 0,
+    "flow_vph": 0,
+    "occupancy": 0,
+    "density_occ_linear_vehpkm": 0,
+    "submission_id": 0,
+    "queue_pred": 0,
+    "path_flow": 0,
+    "departure_time": 0,
+    "origin_zone": 0,
+    "destination_zone": 0,
+    "history_coverage": 0,
+    "future_coverage": 0,
+    "count": 0
+  }
+}

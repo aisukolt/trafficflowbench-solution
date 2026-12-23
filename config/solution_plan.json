@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "paths": {
+    "release_root": "D:/TrafficFlowBench/release/kaggle_public",
+    "artifact_root": "D:/TrafficFlowBench/artifacts/competition-solution"
+  },
+  "development": {
+    "truth_split": "train",
+    "submission_splits": [
+      "validation",
+      "private"
+    ],
+    "smoke_panel": "D12_I5_N",
+    "random_seed": 2026
+  },
+  "validation": {
+    "unit": "calendar_day",
+    "schemes": [
+      "rolling_month",
+      "incident_like_days",
+      "leave_one_corridor_family_out"
+    ],
+    "task1_physics_max_state_score_drop": 0.005
+  },
+  "task_order": [
+    {
+      "name": "task1_task3",
+      "weight": 0.5,
+      "p0": "historical_interpolation_gbdt",
+      "p1": "low_rank_or_grin_plus_physics_projection"
+    },
+    {
+      "name": "task4",
+      "weight": 0.2,
+      "p0": "ridge_nnls",
+      "p1": "weighted_nnls_qp_or_kl"
+    },
+    {
+      "name": "task2",
+      "weight": 0.3,
+      "p0": "condition_specific_gbdt",
+      "p1": "tcn_or_stgnn_with_structured_decoding"
+    }
+  ]
+}

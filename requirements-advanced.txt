@@ -1,0 +1,4 @@
+-r requirements.txt
+catboost==1.2.10
+lightgbm==4.6.0
+scikit-learn==1.9.0

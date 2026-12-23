@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+kaggle.json
+
+# Local data and results. The data package is distributed through Kaggle and is
+# never committed here.
+/data/
+/release/
+/reports/
+/artifacts/
+/experiments/runs/
+/config/solution.local.json
+*.parquet
+*.cbm
+*.pkl
+*.pt
+*.npz
+*.csv.gz
+submission*.csv
+*_submission.csv
